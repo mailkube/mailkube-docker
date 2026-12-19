@@ -20,7 +20,7 @@
 #  Single stage: nothing is compiled, so a builder stage would only produce a
 #  second copy of the same apk closure.
 # =============================================================================
-FROM alpine:3.24@sha256:f59abe656b692d901e184be3445e084786602108599d2a51d229c0f5a48c71bf
+FROM alpine:3.25@sha256:69447917796609cfd4bc55d0e4989e311549510ca3c5ee4eb768e25dce5f78bc
 
 #  Build-time shell only (this does not affect ENTRYPOINT, which uses /bin/sh).
 #  pipefail matters for the assertion block below: without it, a `postconf` that
